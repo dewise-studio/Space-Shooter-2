@@ -1,0 +1,103 @@
+{
+  "id": "./",
+  "name": "DE-WISE Space Shooter 2",
+  "short_name": "Space Shooter 2",
+  "description": "Offline arcade space shooter with 10 Basic & Challenge stages, 10 sculpted bosses, Nova Bombs, and Star Hangar upgrades.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "theme_color": "#070d21",
+  "background_color": "#060a16",
+  "categories": ["games", "arcade", "action"],
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/shoot.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Space Shooter 2 Hero & Combat"
+    },
+    {
+      "src": "./screenshots/gameplay-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop Flight Telemetry & Boss Battle"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Play Basic Mode",
+      "short_name": "Basic",
+      "description": "Jump straight into Basic Sector",
+      "url": "./index.html?mode=basic",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Play Challenge Mode",
+      "short_name": "Challenge",
+      "description": "Jump straight into Challenge Sector",
+      "url": "./index.html?mode=challenge",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Star Hangar",
+      "short_name": "Hangar",
+      "description": "Upgrade ship weapons and Nova Reserves",
+      "url": "./index.html?view=hangar",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "launch_handler": {
+    "client_mode": ["focus-existing", "auto"]
+  },
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+dewise",
+      "url": "./index.html?launch=%s"
+    }
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
